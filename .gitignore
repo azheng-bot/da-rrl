@@ -1,0 +1,16 @@
+__pycache__/
+teacher_ckpt/
+teacher_test/
+logs/
+final_logs/
+run_logs/
+logs_test/
+result/
+csv/
+wrong_csv/
+png/
+analysis_tcql/
+*_replay.mp4
+*_uncertainty.txt
+*_uncertainty_plot.png
+*_confidence_plot.png
